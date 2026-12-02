@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-11-30T19:16:42.482Z",
+  "updatedAt": "2026-12-02T02:35:48.212Z",
   "articles": [
+    {
+      "title": "Post-quantum cryptography is still safe",
+      "source": "Cloudflare Blog",
+      "category": "Réseaux & cybersécurité",
+      "date": "2026-12-01T01:04:14.000Z",
+      "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's wha",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+    },
+    {
+      "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-01T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/"
+    },
+    {
+      "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-01T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-01T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-01T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-01T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/"
+    },
     {
       "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
       "source": "CERT-FR",
@@ -210,14 +258,6 @@
       "url": "https://blog.cloudflare.com/search-for-agents/"
     },
     {
-      "title": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes d'information (ANSSI) a constaté de multiples compro",
-      "url": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/"
-    },
-    {
       "title": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
       "source": "CERT-FR",
       "category": "Cybersécurité",
@@ -248,46 +288,6 @@
       "date": "2026-11-25T00:00:00.000Z",
       "summary": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Symfony (25 novembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/"
-    },
-    {
-      "title": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement exploitée.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Tenable Enclave Security (25 novembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/"
-    },
-    {
-      "title": "Vulnérabilité dans Laravel (25 novembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-11-25T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-11-24T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/"
     }
   ],
   "errors": []
