@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T01:48:30.741Z",
+  "updatedAt": "2026-12-16T02:21:46.970Z",
   "articles": [
     {
       "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
@@ -190,7 +190,7 @@
       "source": "Cloudflare Blog",
       "category": "Réseaux & cybersécurité",
       "date": "2026-12-10T10:00:00.000Z",
-      "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implication",
+      "summary": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implication",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
     },
     {
