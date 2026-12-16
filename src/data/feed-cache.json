@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-16T02:21:46.970Z",
+  "updatedAt": "2026-12-16T17:16:26.346Z",
   "articles": [
+    {
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "source": "Cloudflare Blog",
+      "category": "Réseaux & cybersécurité",
+      "date": "2026-12-16T14:01:07.000Z",
+      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"
+    },
+    {
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "source": "Cloudflare Blog",
+      "category": "Réseaux & cybersécurité",
+      "date": "2026-12-16T14:00:00.000Z",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/"
+    },
+    {
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "source": "Cloudflare Blog",
+      "category": "Réseaux & cybersécurité",
+      "date": "2026-12-16T14:00:00.000Z",
+      "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/"
+    },
+    {
+      "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-16T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/"
+    },
+    {
+      "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-16T00:00:00.000Z",
+      "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a ",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/"
+    },
+    {
+      "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-15T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/"
+    },
     {
       "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
       "source": "Cloudflare Blog",
@@ -22,7 +70,7 @@
       "source": "CERT-FR",
       "category": "Cybersécurité",
       "date": "2026-12-14T00:00:00.000Z",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadreExploitée d'une analyse de",
+      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques ",
       "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/"
     },
     {
@@ -240,54 +288,6 @@
       "date": "2026-12-10T00:00:00.000Z",
       "summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateu",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/"
-    },
-    {
-      "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-10T00:00:00.000Z",
-      "summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits *root*. Elle se trouve d",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/"
-    },
-    {
-      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-      "source": "Cloudflare Blog",
-      "category": "Réseaux & cybersécurité",
-      "date": "2026-12-09T20:27:24.000Z",
-      "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
-      "url": "https://blog.cloudflare.com/new-security-audit-skill/"
-    },
-    {
-      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-      "source": "Cloudflare Blog",
-      "category": "Réseaux & cybersécurité",
-      "date": "2026-12-09T14:00:00.000Z",
-      "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
-      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/"
     }
   ],
   "errors": []
