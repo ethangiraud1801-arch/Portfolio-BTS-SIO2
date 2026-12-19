@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-18T12:49:00.776Z",
+  "updatedAt": "2026-12-19T12:12:11.363Z",
   "articles": [
+    {
+      "title": "Observing BGP during an RPKI outage",
+      "source": "Cloudflare Blog",
+      "category": "Réseaux & cybersécurité",
+      "date": "2026-12-18T16:45:08.000Z",
+      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/"
+    },
+    {
+      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-18T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/"
+    },
+    {
+      "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-18T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/"
+    },
+    {
+      "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-18T00:00:00.000Z",
+      "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de ",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/"
+    },
     {
       "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
       "source": "CERT-FR",
@@ -256,38 +288,6 @@
       "date": "2026-12-11T00:00:00.000Z",
       "summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-11T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Citrix. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/"
-    },
-    {
-      "title": "What we learned from scaling Git to 40 million repos in 3 months",
-      "source": "Cloudflare Blog",
-      "category": "Réseaux & cybersécurité",
-      "date": "2026-12-10T14:02:57.000Z",
-      "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
-      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"
-    },
-    {
-      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-      "source": "Cloudflare Blog",
-      "category": "Réseaux & cybersécurité",
-      "date": "2026-12-10T14:00:00.000Z",
-      "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
-      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/"
-    },
-    {
-      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-      "source": "Cloudflare Blog",
-      "category": "Réseaux & cybersécurité",
-      "date": "2026-12-10T10:00:00.000Z",
-      "summary": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implication",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
     }
   ],
   "errors": []
