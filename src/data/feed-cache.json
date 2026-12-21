@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T12:20:16.444Z",
+  "updatedAt": "2026-12-21T15:26:54.929Z",
   "articles": [
+    {
+      "title": "Introducing global rate limiting",
+      "source": "Cloudflare Blog",
+      "category": "Réseaux & cybersécurité",
+      "date": "2026-12-21T14:00:00.000Z",
+      "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/"
+    },
     {
       "title": "Observing BGP during an RPKI outage",
       "source": "Cloudflare Blog",
@@ -280,14 +288,6 @@
       "date": "2026-12-11T00:00:00.000Z",
       "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/"
-    },
-    {
-      "title": "Vulnérabilité dans Stormshield Network Security (11 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-11T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Stormshield Network Security. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/"
     }
   ],
   "errors": []
