@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:26:54.929Z",
+  "updatedAt": "2026-12-22T14:03:52.944Z",
   "articles": [
     {
       "title": "Introducing global rate limiting",
@@ -8,6 +8,14 @@
       "date": "2026-12-21T14:00:00.000Z",
       "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
       "url": "https://blog.cloudflare.com/global-rate-limiting/"
+    },
+    {
+      "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-21T00:00:00.000Z",
+      "summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe globalement en 2026 une",
+      "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/"
     },
     {
       "title": "Observing BGP during an RPKI outage",
@@ -280,14 +288,6 @@
       "date": "2026-12-11T00:00:00.000Z",
       "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/"
-    },
-    {
-      "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-11T00:00:00.000Z",
-      "summary": "Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/"
     }
   ],
   "errors": []
