@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-23T13:51:41.741Z",
+  "updatedAt": "2026-12-24T13:55:28.859Z",
   "articles": [
+    {
+      "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/"
+    },
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "source": "Cloudflare Blog",
+      "category": "Réseaux & cybersécurité",
+      "date": "2026-12-23T20:11:04.000Z",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+    },
+    {
+      "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-23T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Evidian Web Access Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/"
+    },
+    {
+      "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-23T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans MongoDB Ops Manager. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/"
+    },
     {
       "title": "Introducing Autonomous WAF: The attack is in the pattern",
       "source": "Cloudflare Blog",
@@ -256,38 +288,6 @@
       "date": "2026-12-11T00:00:00.000Z",
       "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-11T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-11T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-11T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-11T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/"
     }
   ],
   "errors": []
