@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-27T13:20:48.245Z",
+  "updatedAt": "2026-12-28T16:42:26.116Z",
   "articles": [
+    {
+      "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-28T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/"
+    },
+    {
+      "title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-28T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/"
+    },
+    {
+      "title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-28T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/"
+    },
     {
       "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
       "source": "CERT-FR",
@@ -264,30 +288,6 @@
       "date": "2026-12-14T00:00:00.000Z",
       "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques ",
       "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-14T00:00:00.000Z",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/"
-    },
-    {
-      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-      "source": "Cloudflare Blog",
-      "category": "Réseaux & cybersécurité",
-      "date": "2026-12-11T15:59:41.000Z",
-      "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for be",
-      "url": "https://blog.cloudflare.com/pq-your-domain/"
-    },
-    {
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "source": "Cloudflare Blog",
-      "category": "Réseaux & cybersécurité",
-      "date": "2026-12-11T14:00:00.000Z",
-      "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/"
     }
   ],
   "errors": []
