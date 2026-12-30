@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-29T15:03:07.357Z",
+  "updatedAt": "2026-12-30T14:22:19.036Z",
   "articles": [
+    {
+      "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-30T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-30T00:00:00.000Z",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Meteor. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/"
+    },
+    {
+      "title": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+      "source": "CERT-FR",
+      "category": "Cybersécurité",
+      "date": "2026-12-30T00:00:00.000Z",
+      "summary": "Une vulnérabilité a été découverte dans Apache Perl. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/"
+    },
     {
       "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
       "source": "CERT-FR",
@@ -264,30 +288,6 @@
       "date": "2026-12-15T00:00:00.000Z",
       "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/"
-    },
-    {
-      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-      "source": "Cloudflare Blog",
-      "category": "Réseaux & cybersécurité",
-      "date": "2026-12-14T17:16:25.000Z",
-      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
-      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/"
-    },
-    {
-      "title": "Programmable Flow Protection is now generally available",
-      "source": "Cloudflare Blog",
-      "category": "Réseaux & cybersécurité",
-      "date": "2026-12-14T14:00:00.000Z",
-      "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
-      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/"
-    },
-    {
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
-      "source": "CERT-FR",
-      "category": "Cybersécurité",
-      "date": "2026-12-14T00:00:00.000Z",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques ",
-      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/"
     }
   ],
   "errors": []
