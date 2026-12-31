@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:22:19.036Z",
+  "updatedAt": "2026-12-31T14:34:35.862Z",
   "articles": [
     {
       "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
@@ -62,7 +62,7 @@
       "source": "CERT-FR",
       "category": "Cybersécurité",
       "date": "2026-12-24T00:00:00.000Z",
-      "summary": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les identifiants et le descri",
+      "summary": "**[Mise à jour du 31 décembre 2026]** L'éditeur a effectué plusieurs mises à jour de son avis, notamment pour indiquer que : * la branche 24, pourtant encore activement maintenue, ne recevra pas de correctif pour les vulnérabilités citées à cause d'incompatibi",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/"
     },
     {
